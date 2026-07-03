@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="CSS/style.css">
+  <title>El Buen Sazón – Restaurante Norteño Trujillo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Cormorant+Garamond:wght@300;400;600&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="imagenes/icono.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="imagenes/icono.png" type="image/png" sizes="16x16">
+
+</head>
+
+<body>
+  <style>
+  </style>
+  <nav class="principal">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+    <a class="nav-logo-texto" href="#hero">
+      <img src="imagenes/logo.jpg" alt="Logo El Buen Sazón" class="logo-img">
+      <div>
+        El Buen Sazón
+        <small>Trujillo · Perú</small>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#historia">Historia</a></li>
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="#horario">Horario</a></li>
+      <li><a href="#comentarios">Reseñas</a></li>
+      <li><a href="#envios">Envíos</a></li>
+      <li><a href="reservar.html" class="nav-cta">Reservar</a></li>
+    </ul>
+    <label class="hamburger-label" for="nav-toggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </label>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-bg-degradado"></div>
+    <div class="hero-bg-foto"></div>
+    <div class="hero-patron"></div>
+
+    <div class="hero-contenido">
+      <div class="hero-linea"></div>
+      <h1 class="hero-titulo">
+        El Buen Sazón
+        <em>Auténtica cocina norteña</em>
+      </h1>
+      <p class="hero-subtitulo">
+        Un rincón de sabor en el corazón de Trujillo, donde cada plato lleva el alma
+        y la tradición de la gastronomía peruana del norte.
+      </p>
+
+      <div class="hero-badges">
+        <span class="badge">🌶 Trujillo, Perú</span>
+        <span class="badge">🍽 Cocina Norteña</span>
+        <span class="badge">👨‍👩‍👧 Restaurante Familiar</span>
+      </div>
+    </div>
+
+    <a href="#historia" class="hero-flecha" aria-label="Ir a Historia">↓</a>
+  </section>
+  <section id="historia">
+    <div class="contenedor">
+      <div class="historia-grid">
+        <div class="historia-foto-wrap">
+
+          <img src="imagenes/historia.jpg" alt="Historia de El Buen Sazón" style="width:100%; aspect-ratio:4/5; object-fit:cover; 
+     border-radius:4px; box-shadow: 0 10px 25px rgba(172, 103, 0, 0.747);">
+
+          <div class="historia-placa">
+            <strong>2010</strong>
+            <span>Fundado</span>
+          </div>
+        </div>
+
+
+        <div class="historia-texto">
+          <div class="etiqueta-seccion">Nuestra Historia</div>
+
+          <h2 class="titulo-seccion">Tradición con <em>sazón de casa</em></h2>
+
+          <p style="margin-top:1.5rem">
+            Nacimos en el corazón de Trujillo en el año 2010, con la misión de llevar
+            a cada mesa los sabores auténticos que han dado fama a la cocina norteña peruana.
+            Lo que empezó como un sueño familiar, hoy es un referente de la gastronomía local.
+          </p>
+          <p>
+            Cada plato que servimos lleva ingredientes frescos del mercado La Hermelinda,
+            preparados con las recetas que han pasado de generación en generación. Nuestro
+            Shambar de los lunes, nuestro Cabrito con frejoles y nuestro inconfundible
+            Ceviche son prueba de que la tradición tiene un sabor especial.
+          </p>
+
+          <div class="valores-grid">
+            <div class="valor-item">
+              <strong>Ingredientes</strong>
+              <span>Frescos y locales cada día</span>
+            </div>
+            <div class="valor-item">
+              <strong>Recetas</strong>
+              <span>Heredadas de generaciones</span>
+            </div>
+            <div class="valor-item">
+              <strong>Ambiente</strong>
+              <span>Familiar y acogedor</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="contenedor">
+      <div style="text-align:center">
+        <div class="etiqueta-seccion" style="justify-content:center">Nuestra Carta</div>
+        <h2 class="titulo-seccion">Sabores que <em>enamoran</em></h2>
+      </div>
+
+      <nav class="menu-nav" aria-label="Categorías del menú">
+        <a href="#entradas">Entradas</a>
+        <a href="#principales">Platos Principales</a>
+        <a href="#bebidas-sec">Bebidas</a>
+      </nav>
+
+      <div class="menu-categoria" id="entradas">
+        <h3 style="color: #5C0E0E ;">Entradas</h3>
+        <div class="platos-grid">
+
+          <div class="plato-card">
+            <div class="plato-img-wrap bg-ceviche">
+              <img src="imagenes/ceviche.jpg" alt="Ceviche"style="width:100%; height:100%; object-fit:cover; border-radius:4px;">
+            </div>
+            <div class="plato-body">
+              <div class="plato-nombre">Ceviche Norteño</div>
+              <div class="plato-desc">Pescado fresco del día marinado en limón de Chulucanas, con ají amarillo, cebolla
+                morada y culantro.</div>
+              <div class="plato-pie">
+                <span class="plato-precio">S/ 10</span>
+                <span class="plato-etiq">Especialidad</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="plato-card">
+            <div class="plato-img-wrap bg-papa">
+              <img src="imagenes/papa.jpg" alt="Papa a la Huancaína"
+                style="width:100%; height:100%; object-fit:cover; border-radius:4px;">
+            </div>
+            <div class="plato-body">
+              <div class="plato-nombre">Papa a la Huancaína</div>
+              <div class="plato-desc">Papas amarillas cocidas bañadas en cremosa salsa de ají amarillo, leche y queso
+                fresco.</div>
+              <div class="plato-pie">
+                <span class="plato-precio">S/ 8</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="plato-card">
+            <div class="plato-img-wrap bg-ocopa">
+              <img src="imagenes/ocopa.jpg" alt="Ocopa"style="width:100%; height:100%; object-fit:cover; border-radius:4px;">
+            </div>
+            <div class="plato-body">
+              <div class="plato-nombre">Ocopa</div>
+              <div class="plato-desc">Consiste en una crema de huacatay servido sobre papas cocidas, 
+                similar a la Papa a la Huancaína.</div>
+              <div class="plato-pie">
+                <span class="plato-precio">S/ 10</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="plato-card">
+            <div class="plato-img-wrap bg-sangresita">
+              <img src="imagenes/sangresita.jpg" alt="Sangresita"style="width:100%; height:100%; object-fit:cover; border-radius:4px;">
+            </div>
+            <div class="plato-body">
+              <div class="plato-nombre">Sangrecita</div>
+              <div class="plato-desc">Es un guiso que se elabora con sangre de pollo y ocasionalmente con sangre de cerdo. 
+                Se fríe con especias como el orégano y la hierbabuena y se mezcla con cebollita china.</div>
+              <div class="plato-pie">
+                <span class="plato-precio">S/ 12</span>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+
+      <div class="menu-categoria" id="principales">
+        <h3 style="color: #5C0E0E;">Platos Principales</h3>
+        <div class="platos-grid">
+
+          <div class="plato-card">
+            <div class="plato-img-wrap bg-cabrito">
+              <img src="imagenes/cabrito.jpg" alt="Cabrito"style="width:100%; height:100%; object-fit:cover; border-radius:4px;">
+            </div>
+            <div class="plato-body">
+              <div class="plato-nombre">Cabrito con Frejoles</div>
+              <div class="plato-desc">Tierno cabrito macerado en chicha de jora, servido con frejoles guisados al estilo
+                norteño y arroz.</div>
+              <div class="plato-pie">
+                <span class="plato-precio">S/ 21</span>
+                <span class="plato-etiq">El más pedido</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="plato-card">
+            <div class="plato-img-wrap bg-seco">
+              <img src="imagenes/seco.jpg" alt="Seco de cabrito"style="width:100%; height:100%; object-fit:cover; border-radius:4px;">
+            </div>
+            <div class="plato-body">
+              <div class="plato-nombre">Seco de Cabrito</div>
+              <div class="plato-desc">Clásico norteño: guiso de cabrito con culantro, zapallo loche, chicha de jora y
+                especias de la tierra.</div>
+              <div class="plato-pie">
+                <span class="plato-precio">S/ 25</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="plato-card">
+            <div class="plato-img-wrap bg-shambar">
+              <img src="imagenes/shambar.jpg" alt="Shambar"style="width:100%; height:100%; object-fit:cover; border-radius:4px;">
+            </div>
+            <div class="plato-body">
+              <div class="plato-nombre">Shambar</div>
+              <div class="plato-desc">Sopa tradicional trujillana con trigo partido, menestras variadas, jamón y
+                hierbabuena.</div>
+              <div class="plato-pie">
+                <span class="plato-precio">S/ 20</span>
+                <span class="plato-etiq">Solo lunes</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="plato-card">
+            <div class="plato-img-wrap bg-arroz">
+              <img src="imagenes/pato.jpg" alt="Arroz con pato"style="width:100%; height:100%; object-fit:cover; border-radius:4px;">
+            </div>
+            <div class="plato-body">
+              <div class="plato-nombre">Arroz con Pato</div>
+              <div class="plato-desc">Pato tierno cocinado en chicha de jora, servido sobre arroz verde al culantro con
+                salsa criolla.</div>
+              <div class="plato-pie">
+                <span class="plato-precio">S/ 28</span>
+                <span class="plato-etiq">Favorito</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="plato-card">
+            <div class="plato-img-wrap bg-arroz">
+              <img src="imagenes/cevhichecnegras.jpg" alt="Ceviche de conchas negras"style="width:100%; height:100%; object-fit:cover; border-radius:4px;">
+            </div>
+            <div class="plato-body">
+              <div class="plato-nombre">Ceviche de conchas negras</div>
+              <div class="plato-desc">Se elabora a partir de conchas negras frescas, acompañadas de ingredientes que resaltan su sabor.</div>
+              <div class="plato-pie">
+                <span class="plato-precio">S/ 30</span>
+                <span class="plato-etiq">Plato de la semana</span>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="plato-card">
+            <div class="plato-img-wrap bg-arroz">
+              <img src="imagenes/pepian de pavita.jpg" alt="Pepian de Pavita"style="width:100%; height:100%; object-fit:cover; border-radius:4px;">
+            </div>
+            <div class="plato-body">
+              <div class="plato-nombre">Pepian de Pavita</div>
+              <div class="plato-desc">Plato tradicional de la región, preparado con carne de pavo y especias locales.</div>
+              <div class="plato-pie">
+                <span class="plato-precio">S/ 30</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="plato-card">
+            <div class="plato-img-wrap bg-arroz">
+              <img src="imagenes/sopateologa.jpg" alt="Sopa Teologa"style="width:100%; height:100%; object-fit:cover; border-radius:4px;">
+            </div>
+            <div class="plato-body">
+              <div class="plato-nombre">Sopa Teologa</div>
+              <div class="plato-desc">La sopa teóloga es una sopa peruana, tradicional del departamento de La Libertad. También es llamada boda de Moche o sopa de fiesta.</div>
+              <div class="plato-pie">
+                <span class="plato-precio">S/ 35</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="plato-card">
+            <div class="plato-img-wrap bg-arroz">
+              <img src="imagenes/secochabelo.jpg" alt="Seco de Chabelo"style="width:100%; height:100%; object-fit:cover; border-radius:4px;">
+            </div>
+            <div class="plato-body">
+              <div class="plato-nombre">Seco de Chabelo</div>
+              <div class="plato-desc">Plato tradicional de la región de Piura, preparado con carne de res y especias locales.</div>
+              <div class="plato-pie">
+                <span class="plato-precio">S/ 33</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        
+      </div>
+
+      <div class="menu-categoria" id="bebidas-sec">
+        <h3 style="color: #5C0E0E;">Bebidas</h3>
+        <div class="bebidas-grid">
+          <div class="bebida-card">
+            <img src="imagenes/jora.jpg" alt="Chicha de Jora" style="width:60px; height:60px; object-fit:cover; border-radius:8px;">
+            <div>
+              <div class="bebida-nombre">Chicha de Jora</div>
+              <div class="bebida-desc">Bebida ancestral fermentada de maíz</div>
+            </div>
+            <span class="bebida-precio">S/ 10</span>
+          </div>
+          <div class="bebida-card">
+            <img src="imagenes/chicha.jpg" alt="Chicha Morada" style="width:60px; height:60px; object-fit:cover; border-radius:8px;">
+            <div>
+              <div class="bebida-nombre">Chicha Morada</div>
+              <div class="bebida-desc">Refresco de maíz morado, receta de la casa</div>
+            </div>
+            <span class="bebida-precio">S/ 8</span>
+          </div>
+          <div class="bebida-card">
+            <img src="imagenes/inka.jpg" alt="Inka Cola" style="width:60px; height:60px; object-fit:cover; border-radius:8px;">
+            <div>
+              <div class="bebida-nombre">Inca Kola</div>
+              <div class="bebida-desc">La bebida de sabor nacional</div>
+            </div>
+            <span class="bebida-precio">S/ 8</span>
+          </div>
+          <div class="bebida-card">
+            <img src="imagenes/limonada.jpg" alt="Limonada" style="width:60px; height:60px; object-fit:cover; border-radius:8px;">
+            <div>
+              <div class="bebida-nombre">Limonada</div>
+              <div class="bebida-desc">Limón fresco de Chulucanas con azúcar</div>
+            </div>
+            <span class="bebida-precio">S/ 7</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+    <section id="horario">
+      <div class="contenedor">
+        <div class="etiqueta-seccion">Visítanos</div>
+        <h2 class="titulo-seccion">Horario & <em>Contacto</em></h2>
+        <div class="horario-grid">
+
+          <div class="tabla-horario">
+            <table>
+              <thead>
+                <tr>
+                  <th>Día</th>
+                  <th>Horario</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Lunes a Viernes</td>
+                  <td>8:00 am – 10:00 pm</td>
+                </tr>
+                <tr>
+                  <td>Sábado a Domingo</td>
+                  <td>10:00 am – 8:00 pm</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="contacto-info">
+            <div class="contacto-item">
+              <div class="contacto-icono">📍</div>
+              <div>
+                <strong>Dirección</strong>
+                <p>Av. España 1234, Urb. El Recreo<br>Trujillo, La Libertad – Perú</p>
+              </div>
+            </div>
+            <div class="contacto-item">
+              <div class="contacto-icono">📞</div>
+              <div>
+                <strong>Teléfono & WhatsApp</strong>
+                <p>918-860-683<br>Pedidos y reservas</p>
+              </div>
+            </div>
+            <div class="contacto-item">
+              <div class="contacto-icono">✉️</div>
+              <div>
+                <strong>Correo electrónico</strong>
+                <p>ElBuenSazon@gmail.com</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="comentarios">
+      <div class="contenedor">
+        <div class="etiqueta-seccion">Reseñas</div>
+        <h2 class="titulo-seccion">Lo que dicen <em>nuestros comensales</em></h2>
+
+        <div class="resenas-grid">
+
+          <div class="resena-card">
+            <div class="estrellas">★★★★★</div>
+            <p class="resena-texto">El mejor ceviche de toda Trujillo, sin duda. El pescado es fresco, el limón de
+              Chulucanas le da un sabor único. Ya llevo tres visitas este mes.</p>
+            <div class="resena-autor">
+              <div class="autor-avatar">MR</div>
+              <div>
+                <div class="autor-nombre">María Rodríguez</div>
+                <div class="autor-fecha">Mayo 2026</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="resena-card">
+            <div class="estrellas">★★★★★</div>
+            <p class="resena-texto">El Shambar de los lunes es una delicia. Vine de Lima solo para probarlo y valió cada
+              kilómetro. El ambiente familiar hace que te sientas en casa.</p>
+            <div class="resena-autor">
+              <div class="autor-avatar">CL</div>
+              <div>
+                <div class="autor-nombre">Carlos Luna</div>
+                <div class="autor-fecha">Abril 2026</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="resena-card">
+            <div class="estrellas">★★★★☆</div>
+            <p class="resena-texto">El Arroz con Pato es exquisito, se nota que usan ingredientes de calidad. El
+              servicio es muy amable y rápido. Definitivamente lo recomiendo.</p>
+            <div class="resena-autor">
+              <div class="autor-avatar">AP</div>
+              <div>
+                <div class="autor-nombre">Ana Pérez</div>
+                <div class="autor-fecha">Abril 2026</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="resena-form-wrap">
+          <h3>Deja tu reseña ✦</h3>
+          <div class="estrellas-selector" role="group" aria-label="Puntuación">
+            <input type="radio" id="s5" name="rating" value="5"><label for="s5" title="5 estrellas">★</label>
+            <input type="radio" id="s4" name="rating" value="4"><label for="s4" title="4 estrellas">★</label>
+            <input type="radio" id="s3" name="rating" value="3"><label for="s3" title="3 estrellas">★</label>
+            <input type="radio" id="s2" name="rating" value="2"><label for="s2" title="2 estrellas">★</label>
+            <input type="radio" id="s1" name="rating" value="1"><label for="s1" title="1 estrella">★</label>
+          </div>
+          <!-- 🔧 Para recibir las reseñas por email usa formspree.io (gratis)
+           Registra tu cuenta y pon tu URL en action="" -->
+          <form action="#" method="post">
+            <div class="rf-grupo">
+              <label for="cf-nombre">Tu nombre</label>
+              <input type="text" id="cf-nombre" name="nombre" placeholder="¿Cómo te llamas?" required>
+            </div>
+            <div class="rf-grupo">
+              <label for="cf-texto">Tu experiencia</label>
+              <textarea id="cf-texto" name="mensaje" rows="3" placeholder="Cuéntanos qué te pareció..."
+                required></textarea>
+            </div>
+            <button type="submit" class="btn-comentar">Publicar reseña</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="envios">
+      <div class="contenedor">
+        <div class="envios-grid">
+
+          <div class="envios-texto">
+            <div class="etiqueta-seccion">A Tu Puerta</div>
+            <h2 class="titulo-seccion">Envíos a <em>domicilio</em></h2>
+            <p style="margin-top:1.5rem">
+              ¡Llevamos el buen sazón hasta tu hogar! Realizamos entregas a domicilio en toda
+              la ciudad de Trujillo. Llámanos o escríbenos por WhatsApp para hacer tu pedido.
+            </p>
+
+            <div class="envios-features">
+              <div class="envio-item">
+                <span class="envio-icono">🏍</span>
+                <div>
+                  <strong>Entrega rápida</strong>
+                  <span>30 a 50 minutos en promedio</span>
+                </div>
+              </div>
+              <div class="envio-item">
+                <span class="envio-icono">🗺</span>
+                <div>
+                  <strong>Toda la ciudad</strong>
+                  <span>Cobertura en todo Trujillo</span>
+                </div>
+              </div>
+              <div class="envio-item">
+                <span class="envio-icono">💳</span>
+                <div>
+                  <strong>Yape y Efectivo</strong>
+                  <span>Medios de pago disponibles</span>
+                </div>
+              </div>
+              <div class="envio-item">
+                <span class="envio-icono">📞</span>
+                <div>
+                  <strong>Pedidos: 918-860-683</strong>
+                  <span>WhatsApp disponible</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mapa-contenedor">
+            <iframe title="Ubicación El Buen Sazón en Trujillo"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31595.97726065434!2d-79.03883!3d-8.11599!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91ad3d2dd04de3a3%3A0xac12c8893c0ec9a!2sTrujillo%2C%20La%20Libertad!5e0!3m2!1ses!2spe!4v1234567890"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-grid">
+
+        <div>
+          <span class="footer-nombre">El Buen Sazón</span>
+          <p class="footer-tagline">
+            Un rincón de sabor auténtico en el corazón de Trujillo.<br>
+            Tradición familiar desde 2010.
+          </p>
+          <div class="redes-sociales">
+            <a class="red-link" href="#" title="Facebook" aria-label="Facebook">f</a>
+            <a class="red-link" href="#" title="Instagram" aria-label="Instagram">ig</a>
+            <a class="red-link" href="#" title="WhatsApp" aria-label="WhatsApp">wp</a>
+            <a class="red-link" href="#" title="TikTok" aria-label="TikTok">tt</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="reservar.html">Reservas</a></li>
+            <li><a href="#envios">Envíos a domicilio</a></li>
+            <li><a href="#horario">Horario</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>El Restaurante</h4>
+          <ul>
+            <li><a href="#historia">Nuestra historia</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="#comentarios">Reseñas</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <p class="footer-contacto-item">📍 Av. España 1234, Trujillo</p>
+          <p class="footer-contacto-item">📞 918-860-683</p>
+          <p class="footer-contacto-item">✉ ElBuenSazon@gmail.com</p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 El Buen Sazón – Todos los derechos reservados</span>
+        <span>Diseñado con ❤ en Trujillo, Perú</span>
+      </div>
+    </footer>
+
+</body>
+
+</html>
